@@ -1,6 +1,4 @@
----
-glean_provenance: {"generation_id":"e36382004a7749ec9fab2709dbe77a95.1","generated_at":"2026-12-02T19:42:05Z","model":"Glean Assistant 570.180"}
----
+
 # Cortex Cloud Multi-Tenant Asset Group Account Extractor
 
 A Python-based utility to extract Cortex Cloud Asset Groups and determine associated Cloud Account IDs across multiple Cognizant Cortex tenants. The tool bypasses slow asset inventory queries by directly parsing asset group membership predicates, producing a consolidated CSV for cross-referencing with Prisma Cloud Account Groups.
@@ -96,5 +94,3 @@ The output CSV file contains the following columns:
 * HTTP 401 / 403 Unauthorized: Ensure the API key has sufficient privileges to read Asset Groups, and verify the `api_key_id` matches the generated key in Cortex Cloud.
 * Connection Timeouts: Verify network egress allows outbound HTTPS traffic on port 443 to Palo Alto Networks Cortex API endpoints.
 * Non-Account Predicates: If an asset group filters on criteria other than cloud accounts (such as IP ranges or hostname tags), `Number of Accounts` will reflect 0 and the sample will indicate dynamic non-account predicate.
-
-*Co-authored with AI from Glean · gen:e36382004a7749ec9fab2709dbe77a95.1 · 2026-12-02T19:42:05Z*
